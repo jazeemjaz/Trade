@@ -1,0 +1,8 @@
+data:
+  ticker: "^NSEI"
+  period: "5y"
+  interval: "1d"
+
+strategy:
+  short_window: 50
+  long_window: 200
